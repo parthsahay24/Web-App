@@ -1,3 +1,1 @@
-hii there
-
-follow the instructions
+hii there, this is a web application of the chrome extension leads tracker app made by me
